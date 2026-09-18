@@ -5,6 +5,8 @@ their own section of the Quick Settings menu, opened from the top-right corner.
 
 Requires GNOME Shell 50.
 
+![Screenshot of the Quick Settings Tray](quick-settings-tray.png)
+
 ## Using it
 
 Icons appear in a six-column grid. The section scrolls when it fills up. Passive
