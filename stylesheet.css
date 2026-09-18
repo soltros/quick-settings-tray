@@ -1,0 +1,8 @@
+.soltros-tray { border-radius: 16px; padding: 14px; background-color: rgba(128, 128, 128, 0.12); }
+.soltros-tray-heading { font-weight: bold; margin-bottom: 10px; }
+.soltros-tray-empty { color: #aaa; font-size: 0.9em; }
+.soltros-tray-scroll { max-height: 168px; }
+.soltros-tray-rows, .soltros-tray-row { spacing: 6px; }
+.soltros-tray-icon { border-radius: 10px; width: 36px; height: 36px; padding: 4px; }
+.soltros-tray-icon:hover, .soltros-tray-icon:focus { background-color: rgba(128, 128, 128, 0.3); }
+.soltros-tray-icon.needs-attention { background-color: rgba(230, 165, 30, 0.25); }

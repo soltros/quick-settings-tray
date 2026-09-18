@@ -1,0 +1,12 @@
+{
+  "uuid": "quick-settings-tray@soltros",
+  "name": "Quick Settings Tray",
+  "description": "AppIndicator and KStatusNotifierItem icons in a contained System Tray section of Quick Settings.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.soltros-quick-settings-tray",
+  "gettext-domain": "AppIndicatorExtension",
+  "url": "https://github.com/soltros/quick-settings-tray"
+}
