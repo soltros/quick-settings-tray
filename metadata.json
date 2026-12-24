@@ -6,7 +6,7 @@
     "50",
     "51"
   ],
-  "version": 1,
+  "version": 2,
   "settings-schema": "org.gnome.shell.extensions.soltros-quick-settings-tray",
   "gettext-domain": "AppIndicatorExtension",
   "url": "https://github.com/soltros/quick-settings-tray"
