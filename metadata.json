@@ -3,7 +3,8 @@
   "name": "Quick Settings Tray",
   "description": "AppIndicator and KStatusNotifierItem icons in a contained System Tray section of Quick Settings.",
   "shell-version": [
-    "50"
+    "50",
+    "51"
   ],
   "version": 1,
   "settings-schema": "org.gnome.shell.extensions.soltros-quick-settings-tray",
