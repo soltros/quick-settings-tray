@@ -3,7 +3,7 @@
 A GNOME Shell extension that puts AppIndicator and KStatusNotifierItem icons in
 their own section of the Quick Settings menu, opened from the top-right corner.
 
-Requires GNOME Shell 50.
+Requires GNOME Shell 50 or 51.
 
 ![Screenshot of the Quick Settings Tray](quick-settings-tray.png)
 
